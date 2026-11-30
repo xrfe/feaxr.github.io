@@ -73,5 +73,5 @@ We may update this Privacy Policy periodically. Any updates will be posted on th
 
 If you have any questions regarding this Privacy Policy or Esum's data practices, please contact us:
 
-- **Email:** feaxr@outlook.com
+- **Email:** info@feaxr.com
 - **Website:** https://feaxr.com
