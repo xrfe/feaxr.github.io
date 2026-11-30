@@ -168,5 +168,5 @@
 <h2>Contact Us</h2>
 <p>If You have any questions about this Privacy Policy, You can contact Us:</p>
 <ul>
-<li>By email: rhuta@msn.com</li>
+<li>By email: info@feaxr.com</li>
 </ul>
