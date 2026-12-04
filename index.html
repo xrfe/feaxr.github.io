@@ -894,6 +894,23 @@
           transition:none!important
         }
       }
+
+      /* Clickable FEAXR icon */
+      .brand-right a {
+        display: inline-block;
+        cursor: pointer;
+      }
+      
+      /* Smooth hover animation */
+      .brand-right img {
+        transition: transform 0.3s ease, filter 0.3s ease;
+      }
+      
+      /* Subtle enlargement and cyan glow */
+      .brand-right a:hover img {
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 15px rgba(44, 226, 232, 0.35));
+      }
     </style>
   </head>
   <body>
@@ -935,7 +952,12 @@
               <div class="identity-rule" aria-hidden="true"></div>
             </div>
             <div class="brand-right">
-              <img src="favicon.png" alt="FEAXR X emblem with spatial digital twin grids">
+              <a href="https://play.google.com/store/apps/details?id=com.feaxr.feaxr"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 title="Download FEAXR on Google Play">
+                <img src="favicon.png" alt="FEAXR app on Google Play">
+              </a>
             </div>
           </div>
           <div class="brand-claim">
