@@ -15,10 +15,10 @@
 <p><strong>Affiliate</strong> means an entity that controls, is controlled by, or is under common control with a party, where &quot;control&quot; means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.</p>
 </li>
 <li>
-<p><strong>Application</strong> refers to Sonar Doppler Measurement Tool, the software program provided by the Company.</p>
+<p><strong>Application</strong> refers to Doppler Sonar Measurement Tool, the software program provided by the Company.</p>
 </li>
 <li>
-<p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Privacy Policy) refers Sonar Doppler Measurement Tool.</p>
+<p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Privacy Policy) refers to Doppler Sonar Measurement Tool.</p>
 </li>
 <li>
 <p><strong>Country/State</strong> refers to: Maryland, United States.</p>
