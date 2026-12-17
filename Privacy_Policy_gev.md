@@ -1,5 +1,5 @@
 <h1>Privacy Policy</h1>
-<p>Last updated: September 24, 2026</p>
+<p>Last updated: December 17, 2026</p>
 <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
 <p>We use Your Personal Data to provide and improve the Service. We collect, use, and disclose Your information as described in this Privacy Policy and, where required by applicable law, only where We have a valid legal basis to do so, including Your consent (where consent is required). This Privacy Policy has been created with the help of the <a href="https://www.termsfeed.com/privacy-policy-generator/" target="_blank">Privacy Policy Generator</a>.</p>
 <h2>Interpretation and Definitions</h2>
@@ -15,10 +15,10 @@
 <p><strong>Affiliate</strong> means an entity that controls, is controlled by, or is under common control with a party, where &quot;control&quot; means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.</p>
 </li>
 <li>
-<p><strong>Application</strong> refers to God's Eye View: 3D Earth Globe, the software program provided by the Company.</p>
+<p><strong>Application</strong> refers to 3D Earth Globe: Live Tracker, the software program provided by the Company.</p>
 </li>
 <li>
-<p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Privacy Policy) refers God's Eye View: 3D Earth Globe.</p>
+<p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Privacy Policy) refers to 3D Earth Globe: Live Tracker.</p>
 </li>
 <li>
 <p><strong>Country/State</strong> refers to: Maryland, United States.</p>
@@ -168,5 +168,5 @@
 <h2>Contact Us</h2>
 <p>If You have any questions about this Privacy Policy, You can contact Us:</p>
 <ul>
-<li>By email: feaxr@outlook.com</li>
+<li>By email: info@feaxr.com</li>
 </ul>
