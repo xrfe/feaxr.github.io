@@ -1,4 +1,8 @@
-
+img {
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
 *{box-sizing:border-box}
 :root{--lime:#caff16;--line:#303232;--grey:#b6bbbe;color-scheme:dark;scroll-behavior:smooth}
 body{background:black;color:#f6f7f5;margin:0;font:16px Arial, sans-serif}
