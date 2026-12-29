@@ -27,6 +27,27 @@
 <script defer src="assets/field-view.js"></script>
 <script defer src="assets/spatial.js"></script>
 <link rel="stylesheet" href="assets/experiments.css">
+<style>
+.intro-film{background:#0b0e0f;border-bottom:1px solid var(--line);padding:clamp(36px,4vw,64px) 0;scroll-margin-top:12px}
+.intro-film--company{border-top:1px solid var(--line);border-bottom:0;background:#090c0d;padding-top:clamp(32px,3.5vw,52px)}
+.film-head{max-width:1120px;margin:0 auto 18px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 20px}
+.film-head p{font-size:clamp(15px,1.15vw,18px);line-height:1.45;color:var(--grey);margin:0}
+.film-frame{position:relative;max-width:1120px;margin:0 auto;aspect-ratio:16/9;background:#050708;border:1px solid #33414a;overflow:hidden}
+.film-poster{position:absolute;inset:0;display:block;margin:0}
+.film-poster img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease,opacity .3s ease}
+.film-poster::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.08),rgba(0,0,0,.48));pointer-events:none}
+.film-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;width:76px;height:76px;border-radius:50%;background:var(--lime);color:#090b0b;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(202,255,22,.16);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.film-play svg{margin-left:3px}
+.film-meta{position:absolute;left:20px;bottom:16px;z-index:1;font:12px/1.4 'Courier New',monospace;letter-spacing:.1em;text-transform:uppercase;color:#f6f7f5;background:rgba(5,7,8,.78);border:1px solid #33414a;padding:6px 10px}
+.film-poster:hover img{transform:scale(1.02);opacity:.92}
+.film-poster:hover .film-play{transform:translate(-50%,-50%) scale(1.07);background:#e1ff75;box-shadow:0 0 0 14px rgba(202,255,22,.22)}
+.film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:610px){
+ .film-head{flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:14px}
+ .film-play{width:60px;height:60px}
+ .film-meta{left:12px;bottom:10px;font-size:10px;padding:4px 8px}
+}
+</style>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +68,7 @@
  <div class="hero-actions">
  <a class="cta" href="#technology">Explore technology <svg class="arrow" style="transform:rotate(135deg)"><use href="#arrow"/></svg></a>
  <a href="#pack" class="try-demo">Try the battery demo <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+ <a href="#overview" class="try-demo">Watch intro <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
  </div>
  </div>
  <figure class="visual" aria-label="Digital twin concepts">
@@ -68,6 +90,24 @@
 <div class="wrap tabs" id="technology"><a href="#energy"><svg class="symbol" aria-hidden="true" viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width=".95"><path d="M5 19 34 5 63 19 34 33Z"/><path d="M5 22 34 8 63 22 34 36Z"/><path d="M5 25 34 11 63 25 34 39Z"/><path d="M5 28 34 14 63 28 34 42Z"/><path d="M5 31 34 17 63 31 34 45Z"/><path d="M5 34 34 20 63 34 34 48Z"/><path d="M5 37 34 23 63 37 34 51Z"/><path d="M5 40 34 26 63 40 34 54Z"/><path d="M5 43 34 29 63 43 34 57Z"/><path d="M5 46 34 32 63 46 34 60Z"/><path d="M5 49 34 35 63 49 34 63Z"/></svg><span><small>01</small>Energy Technologies</span> <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></a>
 <a href="#embodied-intelligence"><svg class="symbol" aria-hidden="true" viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width=".95"><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(0 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(16.36 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(32.72 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(49.08 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(65.44 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(81.8 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(98.16 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(114.52 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(130.88 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(147.24 34 34)"/><ellipse cx="34" cy="34" rx="13" ry="30" transform="rotate(163.6 34 34)"/></svg><span><small>02</small>Embodied Intelligence</span> <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></a>
 <a href="#extended-reality"><svg class="symbol" aria-hidden="true" viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width=".95"><path d="M5 22l39 0 0 39 -39 0Z"/><path d="M6.6 20.4l39 0 0 39 -39 0Z"/><path d="M8.2 18.8l39 0 0 39 -39 0Z"/><path d="M9.8 17.2l39 0 0 39 -39 0Z"/><path d="M11.4 15.6l39 0 0 39 -39 0Z"/><path d="M13 14l39 0 0 39 -39 0Z"/><path d="M14.600000000000001 12.399999999999999l39 0 0 39 -39 0Z"/><path d="M16.200000000000003 10.799999999999999l39 0 0 39 -39 0Z"/><path d="M17.8 9.2l39 0 0 39 -39 0Z"/><path d="M19.4 7.6l39 0 0 39 -39 0Z"/><path d="M21 6l39 0 0 39 -39 0Z"/></svg><span><small>03</small>Extended Reality</span> <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></a></div>
+
+<section id="overview" class="intro-film" aria-label="Company introduction video">
+ <div class="wrap">
+  <div class="film-head">
+   <div class="label">Company overview</div>
+   <p>Watch what we’re doing.</p>
+  </div>
+  <div class="film-frame" data-video-id="fhk_SfQIBoY" data-title="FEAXR AI — Company Introduction">
+   <a class="film-poster" href="https://youtu.be/fhk_SfQIBoY" aria-label="Play FEAXR AI company introduction video">
+    <img src="assets/intro-poster.webp" width="1344" height="756" loading="lazy" decoding="async" alt="FEAXR AI wordmark on a dark grid background">
+    <span class="film-play" aria-hidden="true">
+     <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+    </span>
+    <span class="film-meta">Play film · YouTube</span>
+   </a>
+  </div>
+ </div>
+</section>
 
 <section id="energy" class="wrap pillar">
 <div class="row feature">
@@ -383,6 +423,22 @@
  </div>
 </dialog>
 <footer class="wrap"><span>© 2026 FEAXR LLC</span><a href="https://github.com/xrfe/xr3d">GitHub ↗</a><a href="https://play.google.com/store/apps/developer?id=FEAXR+AI">Google Play ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+document.querySelectorAll('.film-frame').forEach((frame) => {
+  const poster = frame.querySelector('.film-poster');
+  if (!poster) return;
+  poster.addEventListener('click', (e) => {
+    e.preventDefault();
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${frame.dataset.videoId}?autoplay=1&rel=0`;
+    iframe.title = frame.dataset.title || 'FEAXR AI — Company Introduction';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allowFullscreen = true;
+    frame.replaceChildren(iframe);
+  }, { once: true });
+});
+</script>
 </body>
 </html>
 
