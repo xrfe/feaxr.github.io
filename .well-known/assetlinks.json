@@ -12,5 +12,19 @@
         "3C:91:F2:14:B0:9A:A2:A7:EE:8C:48:69:0A:0C:BE:84:0F:49:6F:30:1E:36:2F:09:93:04:76:4C:03:BB:B4:76"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.feaxr.godseyeview.pro",
+      "sha256_cert_fingerprints": [
+        "04:77:50:21:53:DA:F7:C5:05:1C:3C:47:C0:53:EC:19:DE:FE:47:67:A0:3C:CC:4C:1E:7E:2A:AA:1E:4C:DF:B7",
+        "F6:4A:0A:B3:2E:E0:73:E6:9C:BF:5F:18:E2:FA:64:73:ED:E7:40:27:F0:A0:8A:5B:FA:B1:E3:39:46:46:53:75",
+        "F0:78:92:E2:99:75:CB:6F:95:C1:24:45:33:94:04:0B:AF:7D:AC:9E:FA:FD:AE:8A:86:9B:A7:10:25:28:34:6A"
+      ]
+    }
   }
 ]
