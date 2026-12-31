@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.feaxr.godseyeview",
+      "sha256_cert_fingerprints": [
+        "A2:91:A4:78:98:2A:00:8F:E4:04:9F:2C:73:D7:5C:6A:C6:AB:97:D6:C2:CB:15:14:F9:58:0F:71:C6:E8:93:C9",
+        "80:02:76:B8:80:CD:87:5A:F1:1C:CF:B0:48:08:9B:0C:AE:AF:59:DB:9F:74:BB:B4:DB:B8:DE:8A:41:A0:8B:7D",
+        "3C:91:F2:14:B0:9A:A2:A7:EE:8C:48:69:0A:0C:BE:84:0F:49:6F:30:1E:36:2F:09:93:04:76:4C:03:BB:B4:76"
+      ]
+    }
+  }
+]
